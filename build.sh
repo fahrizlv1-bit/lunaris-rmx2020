@@ -1,7 +1,7 @@
 #!/bin/bash
 # Jalankan HANYA lewat "crave run", jangan di devspace.
 # v2: remove-project mediatek, cek egistec, check yg ga pasti jadi warning aja.
-MAINTAINER="szyryjn-unofficial"
+MAINTAINER="fahrizlv1"
 
 rm -rf .repo/local_manifests \
        device/realme/RMX2020 vendor/realme/RMX2020 vendor/realme/RMX2020-ims \
