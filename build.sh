@@ -65,7 +65,7 @@ grep -rl '^ro.lunaris.maintainer=' $D 2>/dev/null | while read f; do
   echo "maintainer prop: $f"
   sed -i "s/^ro.lunaris.maintainer=.*/ro.lunaris.maintainer=$MAINTAINER/" "$f"
 done
-
+sed -i 's/^WITH_GMS.*:=.*/WITH_GMS := false/' $D/*.mk
 export WITH_GMS=false
 . build/envsetup.sh
 lunch lineage_RMX2020-bp4a-userdebug || exit 1
